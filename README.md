@@ -86,5 +86,4 @@ DiffMind is built on the philosophy of **Absolute Privacy**.
 
 ---
 
-## 📜 License
-MIT © [Arun R](https://github.com/arunz3)
+## 
