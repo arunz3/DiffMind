@@ -4,7 +4,8 @@
 
 DiffMind is an elite, privacy-first engineering platform that lives in your terminal. It leverages a Multi-Agent Orchestration pipeline and AST-aware hybrid intelligence to provide the most advanced local code reviews, architectural explanations, and intelligent autofixes available.
 
-![Premium UI](https://raw.githubusercontent.com/arunz3/DiffMind/main/assets/banner.png) *(Note: Placeholder for your banner)*
+<img width="1238" height="132" alt="{BD8B56E9-37FE-453E-AC05-3E9CE8526D0F}" src="https://github.com/user-attachments/assets/089669d9-2d32-44e5-8d6b-13e0364a50d9" />
+
 
 ---
 
