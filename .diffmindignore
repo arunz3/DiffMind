@@ -1,0 +1,4 @@
+# Custom ignores for DiffMind
+temp/
+*.tmp
+logs/
