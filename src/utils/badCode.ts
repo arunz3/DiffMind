@@ -17,12 +17,8 @@ function doThings(x: number) {
 }
 
 // 4. Inefficient logic (Performance)
-function findItem(list: any[], target: any) {
-  for (let i = 0; i < list.length; i++) {
-    for (let j = 0; j < list.length; j++) {
-      if (list[i] === target) return list[i];
-    }
-  }
+function findItem<T>(list: T[], target: T): T | undefined {
+  return list.find((item) => item === target);
 }
 
 // 5. Missing types (Best Practice)
